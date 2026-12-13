@@ -13,7 +13,7 @@ binding = "AI"
 [vars]
 AI_PROVIDER = "workers-ai"                 # "workers-ai" | "openai-compatible" | "anthropic" | "none"
 AI_MODEL = ""                              # empty = the provider's default
-ALLOWED_ORIGINS = "https://YOUR-GITHUB-NAME.github.io"
+ALLOWED_ORIGINS = "https://joandeveloper17.github.io"
 RATE_LIMIT_PER_MINUTE = "12"
 SEMANTIC_SEARCH = "false"                  # "true" enables embeddings retrieval (uses AI quota)
 
