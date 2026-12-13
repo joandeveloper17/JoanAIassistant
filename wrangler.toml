@@ -1,0 +1,38 @@
+name = "joan-ai-representative"
+main = "backend/worker.js"
+compatibility_date = "2026-12-13"
+
+# Keep Workers logs off: privacy by default.
+[observability]
+enabled = false
+
+# Workers AI (free daily allocation). Remove this block to run in limited knowledge mode only.
+[ai]
+binding = "AI"
+
+[vars]
+AI_PROVIDER = "workers-ai"                 # "workers-ai" | "openai-compatible" | "anthropic" | "none"
+AI_MODEL = ""                              # empty = the provider's default
+ALLOWED_ORIGINS = "https://YOUR-GITHUB-NAME.github.io"
+RATE_LIMIT_PER_MINUTE = "12"
+SEMANTIC_SEARCH = "false"                  # "true" enables embeddings retrieval (uses AI quota)
+
+# Cloudflare-side rate limit (needs Wrangler 4.36+). If your plan rejects it, delete this block:
+# the in-memory limiter in backend/rate-limit.js still applies.
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+[ratelimits.simple]
+limit = 12
+period = 60
+
+# Option: serve the website from this Worker too (same origin, real HTTP security headers).
+# Build with API_URL="/" first, then uncomment.
+# [assets]
+# directory = "./dist"
+
+# Optional D1 database instead of the bundled JSON.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "joan-knowledge"
+# database_id = "PASTE-ID"

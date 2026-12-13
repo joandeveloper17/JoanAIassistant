@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Joan's AI representative: public information about Joan's projects and professional interests.">
+  <title>Joan — AI Representative</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#input" data-i18n="skip">Skip to chat</a>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-name">Joan</span>
+      <span class="brand-label" data-i18n="label">AI Representative</span>
+    </div>
+    <div class="top-right">
+      <span id="status" class="status" role="status" data-state="connecting"><span class="dot" aria-hidden="true"></span><span id="status-text">Connecting…</span></span>
+      <label class="sr-only" for="lang" data-i18n="language">Language</label>
+      <select id="lang" class="lang">
+        <option value="en" lang="en">English</option>
+        <option value="es" lang="es">Español</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="ru" lang="ru">Русский</option>
+        <option value="it" lang="it">Italiano</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title" data-i18n="title">Meet Joan's AI representative</h1>
+      <p data-i18n="intro">A first point of contact for public information about Joan's work.</p>
+    </section>
+
+    <section class="chat" aria-labelledby="title">
+      <p id="notice" class="notice" data-i18n="limitedNotice" hidden></p>
+      <div id="log" class="log" role="log" aria-live="polite" tabindex="0"></div>
+      <form id="form" class="composer" novalidate>
+        <label class="sr-only" for="input" data-i18n="inputLabel">Your question</label>
+        <textarea id="input" rows="1" maxlength="500" autocomplete="off" enterkeyhint="send" data-i18n-placeholder="placeholder" placeholder="Ask about Joan…"></textarea>
+        <button id="send" type="submit" data-i18n="send">Send</button>
+      </form>
+    </section>
+
+    <section class="suggestions" aria-labelledby="suggest-title">
+      <h2 id="suggest-title" data-i18n="suggestTitle">Suggested questions</h2>
+      <div id="chips" class="chips"></div>
+    </section>
+    <noscript><p class="notice">JavaScript is required to use this assistant.</p></noscript>
+  </main>
+
+  <footer class="foot">
+    <p data-i18n="footer1">AI Representative of Joan.</p>
+    <p data-i18n="footer2">Information is limited to publicly authorized data. This assistant does not replace direct communication with Joan.</p>
+    <details>
+      <summary data-i18n="privacyTitle">Privacy notice</summary>
+      <p data-i18n="privacy1">No accounts, cookies, analytics or saved chat history. The conversation disappears when you close or reload this page.</p>
+      <p data-i18n="privacy2">Your question is processed to produce an answer. When the online service is used, it passes through Cloudflare and, in AI mode, the configured AI provider. The site hosts may keep technical logs under their own policies.</p>
+      <p data-i18n="privacy3">Please do not type personal or sensitive information.</p>
+    </details>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

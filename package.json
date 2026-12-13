@@ -1,0 +1,13 @@
+{
+  "name": "joan-ai-representative",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Joan - AI Representative",
+  "engines": { "node": ">=20.10" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node --test tests/functionality.test.js tests/security.test.js"
+  }
+}

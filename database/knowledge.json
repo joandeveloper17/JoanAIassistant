@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "_README": "Only records with visibility PUBLIC are ever retrieved. Missing or unknown visibility = hidden. If this repository is public, NEVER put non-public data in this file.",
+  "field_policy": {
+    "id": "PUBLIC",
+    "topic": "PUBLIC",
+    "status": "PUBLIC",
+    "name": "PUBLIC",
+    "aliases": "PUBLIC",
+    "text": "PUBLIC",
+    "timezone": "PUBLIC",
+    "publicly_visible": "PUBLIC",
+    "schedule": "PUBLIC",
+    "unavailable_dates": "PUBLIC",
+    "appointment_note": "PUBLIC",
+    "public_url": "PUBLIC",
+    "notes": "INTERNAL"
+  },
+  "records": [
+    {
+      "id": "profile",
+      "visibility": "PUBLIC",
+      "topic": "profile",
+      "status": "confirmed",
+      "text": {
+        "en": "Joan is a multidisciplinary developer and creative technologist based in Spain, focused on software development, artificial intelligence, realistic simulation and digital experiences.",
+        "es": "Joan es un desarrollador multidisciplinar y tecnólogo creativo de España, centrado en el desarrollo de software, la inteligencia artificial, la simulación realista y las experiencias digitales.",
+        "de": "Joan ist ein multidisziplinärer Entwickler und Creative Technologist aus Spanien mit den Schwerpunkten Softwareentwicklung, künstliche Intelligenz, realistische Simulation und digitale Erlebnisse.",
+        "ru": "Joan — разработчик широкого профиля и креативный технолог из Испании. Основные направления: разработка программного обеспечения, искусственный интеллект, реалистичная симуляция и цифровые продукты.",
+        "it": "Joan è uno sviluppatore multidisciplinare e creative technologist spagnolo, specializzato in sviluppo software, intelligenza artificiale, simulazione realistica ed esperienze digitali."
+      }
+    },
+    {
+      "id": "interests",
+      "visibility": "PUBLIC",
+      "topic": "interests",
+      "status": "confirmed",
+      "text": {
+        "en": "Joan's professional interests include software development, artificial intelligence, game development, aviation simulation, digital product development, 3D modelling and computer graphics, music composition and production, simulation engineering, digital entrepreneurship and creative technology.",
+        "es": "Los intereses profesionales de Joan incluyen el desarrollo de software, la inteligencia artificial, el desarrollo de videojuegos, la simulación aeronáutica, el desarrollo de productos digitales, el modelado 3D y los gráficos por ordenador, la composición y producción musical, la ingeniería de simulación, el emprendimiento digital y la tecnología creativa.",
+        "de": "Zu Joans beruflichen Interessen gehören Softwareentwicklung, künstliche Intelligenz, Spieleentwicklung, Flugsimulation, Entwicklung digitaler Produkte, 3D-Modellierung und Computergrafik, Musikkomposition und -produktion, Simulationstechnik, digitales Unternehmertum und Creative Technology.",
+        "ru": "Профессиональные интересы Joan: разработка ПО, искусственный интеллект, разработка игр, авиасимуляция, создание цифровых продуктов, 3D-моделирование и компьютерная графика, сочинение и продюсирование музыки, симуляционная инженерия, цифровое предпринимательство и креативные технологии.",
+        "it": "Gli interessi professionali di Joan comprendono sviluppo software, intelligenza artificiale, sviluppo di videogiochi, simulazione aeronautica, sviluppo di prodotti digitali, modellazione 3D e computer grafica, composizione e produzione musicale, ingegneria della simulazione, imprenditoria digitale e tecnologia creativa."
+      }
+    },
+    {
+      "id": "skills",
+      "visibility": "PUBLIC",
+      "topic": "skills",
+      "status": "confirmed",
+      "text": {
+        "en": "Joan works across Roblox development, web development, software engineering, AI-assisted development, Blender and 3D modelling, CGI and graphical environments, simulation systems, user interface design, audio and sound design, and technical documentation.",
+        "es": "Joan trabaja en desarrollo en Roblox, desarrollo web, ingeniería de software, desarrollo asistido por IA, Blender y modelado 3D, CGI y entornos gráficos, sistemas de simulación, diseño de interfaces de usuario, audio y diseño de sonido, y documentación técnica.",
+        "de": "Joan arbeitet in den Bereichen Roblox-Entwicklung, Webentwicklung, Softwaretechnik, KI-gestützte Entwicklung, Blender und 3D-Modellierung, CGI und grafische Umgebungen, Simulationssysteme, UI-Design, Audio- und Sounddesign sowie technische Dokumentation.",
+        "ru": "Joan занимается разработкой в Roblox, веб-разработкой, программной инженерией, разработкой с помощью ИИ, Blender и 3D-моделированием, CGI и графическими окружениями, системами симуляции, дизайном интерфейсов, аудио- и саунд-дизайном, а также технической документацией.",
+        "it": "Joan si occupa di sviluppo su Roblox, sviluppo web, ingegneria del software, sviluppo assistito dall'IA, Blender e modellazione 3D, CGI e ambienti grafici, sistemi di simulazione, design di interfacce utente, audio e sound design e documentazione tecnica."
+      }
+    },
+    {
+      "id": "music",
+      "visibility": "PUBLIC",
+      "topic": "music",
+      "status": "confirmed",
+      "text": {
+        "en": "Joan has experience in piano, percussion, trombone, music composition, music production and instrumental arrangements. Joan's musical interests include modern classical music and contemporary genres.",
+        "es": "Joan tiene experiencia en piano, percusión, trombón, composición musical, producción musical y arreglos instrumentales. Sus intereses musicales incluyen la música clásica moderna y los géneros contemporáneos.",
+        "de": "Joan hat Erfahrung mit Klavier, Schlagzeug, Posaune, Komposition, Musikproduktion und Instrumentalarrangements. Zu den musikalischen Interessen gehören moderne klassische Musik und zeitgenössische Genres.",
+        "ru": "У Joan есть опыт игры на фортепиано, ударных и тромбоне, а также сочинения музыки, музыкального продакшена и инструментальных аранжировок. Музыкальные интересы: современная академическая музыка и современные жанры.",
+        "it": "Joan ha esperienza di pianoforte, percussioni, trombone, composizione, produzione musicale e arrangiamenti strumentali. Tra i suoi interessi musicali ci sono la musica classica moderna e i generi contemporanei."
+      }
+    },
+    {
+      "id": "fv-overview",
+      "visibility": "PUBLIC",
+      "topic": "flightvector",
+      "status": "in_development",
+      "text": {
+        "en": "FLIGHTVECTOR FS is a game development studio focused on realistic aviation simulation. Its mission is: \"Realism for everyone, gameplay for everyone.\"",
+        "es": "FLIGHTVECTOR FS es un estudio de desarrollo de videojuegos centrado en la simulación aeronáutica realista. Su misión es: \"Realism for everyone, gameplay for everyone\" (realismo para todos, jugabilidad para todos).",
+        "de": "FLIGHTVECTOR FS ist ein Spieleentwicklungsstudio mit Fokus auf realistische Flugsimulation. Die Mission lautet: „Realism for everyone, gameplay for everyone“ (Realismus für alle, Gameplay für alle).",
+        "ru": "FLIGHTVECTOR FS — студия разработки игр, специализирующаяся на реалистичной авиасимуляции. Миссия студии: «Realism for everyone, gameplay for everyone» (реализм для всех, геймплей для всех).",
+        "it": "FLIGHTVECTOR FS è uno studio di sviluppo di videogiochi specializzato nella simulazione aeronautica realistica. La sua missione è: \"Realism for everyone, gameplay for everyone\" (realismo per tutti, gameplay per tutti)."
+      }
+    },
+    {
+      "id": "fv-vision",
+      "visibility": "PUBLIC",
+      "topic": "flightvector_vision",
+      "status": "planned",
+      "text": {
+        "en": "The vision of FLIGHTVECTOR FS is to develop a highly realistic aviation simulation experience. Expanding beyond Roblox into standalone platforms is an ambition for the future, not a released product.",
+        "es": "La visión de FLIGHTVECTOR FS es desarrollar una experiencia de simulación aeronáutica muy realista. Expandirse más allá de Roblox a plataformas independientes es una ambición de futuro, no un producto publicado.",
+        "de": "Die Vision von FLIGHTVECTOR FS ist ein äußerst realistisches Flugsimulationserlebnis. Die Erweiterung über Roblox hinaus auf eigenständige Plattformen ist ein Zukunftsziel, kein veröffentlichtes Produkt.",
+        "ru": "Видение FLIGHTVECTOR FS — создать максимально реалистичную авиасимуляцию. Выход за пределы Roblox на самостоятельные платформы — это планы на будущее, а не выпущенный продукт.",
+        "it": "La visione di FLIGHTVECTOR FS è sviluppare un'esperienza di simulazione aeronautica estremamente realistica. L'espansione oltre Roblox verso piattaforme indipendenti è un'ambizione futura, non un prodotto pubblicato."
+      }
+    },
+    {
+      "id": "fv-values",
+      "visibility": "PUBLIC",
+      "topic": "flightvector_values",
+      "status": "confirmed",
+      "text": {
+        "en": "The core values of FLIGHTVECTOR FS are quality, realism, innovation, professionalism and community.",
+        "es": "Los valores principales de FLIGHTVECTOR FS son calidad, realismo, innovación, profesionalidad y comunidad.",
+        "de": "Die Grundwerte von FLIGHTVECTOR FS sind Qualität, Realismus, Innovation, Professionalität und Community.",
+        "ru": "Основные ценности FLIGHTVECTOR FS: качество, реализм, инновации, профессионализм и сообщество.",
+        "it": "I valori fondamentali di FLIGHTVECTOR FS sono qualità, realismo, innovazione, professionalità e community."
+      }
+    },
+    {
+      "id": "fv-features",
+      "visibility": "PUBLIC",
+      "topic": "flightvector_features",
+      "status": "in_development",
+      "text": {
+        "en": "FLIGHTVECTOR FS development covers realistic aircraft, cockpit systems, flight physics, airport environments, ground operations, environmental simulation, aviation immersion, aircraft and airport assets, and multiplayer experiences. These are areas of development, not confirmed released features.",
+        "es": "El desarrollo de FLIGHTVECTOR FS abarca aeronaves realistas, sistemas de cabina, física de vuelo, entornos aeroportuarios, operaciones en tierra, simulación ambiental, inmersión aeronáutica, recursos de aviones y aeropuertos, y experiencias multijugador. Son áreas en desarrollo, no funciones publicadas confirmadas.",
+        "de": "Die Entwicklung von FLIGHTVECTOR FS umfasst realistische Flugzeuge, Cockpitsysteme, Flugphysik, Flughafenumgebungen, Bodenabläufe, Umweltsimulation, Immersion, Flugzeug- und Flughafen-Assets sowie Multiplayer-Erlebnisse. Dies sind Entwicklungsbereiche, keine bestätigten veröffentlichten Funktionen.",
+        "ru": "Разработка FLIGHTVECTOR FS охватывает реалистичные самолёты, системы кабины, физику полёта, окружение аэропортов, наземные операции, симуляцию окружающей среды, авиационное погружение, ассеты самолётов и аэропортов и мультиплеер. Это направления разработки, а не подтверждённые выпущенные функции.",
+        "it": "Lo sviluppo di FLIGHTVECTOR FS riguarda aerei realistici, sistemi di cabina, fisica di volo, ambienti aeroportuali, operazioni a terra, simulazione ambientale, immersione aeronautica, asset di aerei e aeroporti ed esperienze multiplayer. Sono aree di sviluppo, non funzionalità pubblicate confermate."
+      }
+    },
+    {
+      "id": "apex",
+      "visibility": "PUBLIC",
+      "topic": "apex",
+      "status": "unconfirmed",
+      "text": {
+        "en": "APEX: Drive Unbound is a Roblox driving and racing game project. TrueVector Studios is associated with digital game development. No release date is confirmed.",
+        "es": "APEX: Drive Unbound es un proyecto de videojuego de conducción y carreras en Roblox. TrueVector Studios está vinculado al desarrollo de videojuegos. No hay fecha de lanzamiento confirmada.",
+        "de": "APEX: Drive Unbound ist ein Fahr- und Rennspielprojekt auf Roblox. TrueVector Studios steht im Zusammenhang mit der Spieleentwicklung. Ein Veröffentlichungstermin ist nicht bestätigt.",
+        "ru": "APEX: Drive Unbound — проект гоночной игры о вождении на Roblox. TrueVector Studios связана с разработкой игр. Дата выхода не подтверждена.",
+        "it": "APEX: Drive Unbound è un progetto di gioco di guida e corse su Roblox. TrueVector Studios è legato allo sviluppo di videogiochi. Non è confermata alcuna data di uscita."
+      }
+    },
+    { "id": "ac-a320", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Airbus A320-200", "aliases": ["a320"] },
+    { "id": "ac-a350", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Airbus A350-1000", "aliases": ["a350"] },
+    { "id": "ac-737", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Boeing 737 MAX 8", "aliases": ["737"] },
+    { "id": "ac-c152", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Cessna 152", "aliases": ["cessna", "c152"] },
+    { "id": "ac-kingair", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Beechcraft King Air 350", "aliases": ["king air", "beechcraft"] },
+    { "id": "ac-g650", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Gulfstream G650", "aliases": ["g650", "gulfstream"] },
+    { "id": "ac-pc24", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Pilatus PC-24", "aliases": ["pc-24", "pc24", "pilatus"] },
+    { "id": "ac-sr22", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Cirrus SR22", "aliases": ["sr22", "cirrus"] },
+    { "id": "ac-tu154", "visibility": "PUBLIC", "topic": "aircraft", "status": "in_development", "name": "Tupolev Tu-154M", "aliases": ["tu-154", "tu154", "tupolev", "ту-154", "туполев"] }
+  ],
+  "availability": {
+    "visibility": "PUBLIC",
+    "publicly_visible": true,
+    "timezone": "Europe/Madrid",
+    "schedule": [{ "days": ["mon", "tue", "wed", "thu", "fri"], "from": "09:00", "to": "14:00" }],
+    "unavailable_dates": [],
+    "appointment_note": null
+  },
+  "contact_policy": {
+    "visibility": "PUBLIC",
+    "public_url": null
+  }
+}

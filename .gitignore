@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.dev.vars
+.env
+.env.*
+!.env.example
+.wrangler/
+config/settings.json
+database/*.private.json
+database/seed.sql
+.claude/
+*.log
